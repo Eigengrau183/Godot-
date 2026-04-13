@@ -1,0 +1,240 @@
+[gd_scene format=3 uid="uid://og3avqxvrecf"]
+
+[ext_resource type="Script" uid="uid://bgsx17w41r0dk" path="res://application.gd" id="1_3k2th"]
+[ext_resource type="Theme" uid="uid://bccn533ci0r0o" path="res://main_theme.tres" id="1_qymcc"]
+[ext_resource type="Theme" uid="uid://ca2u4lcps6ljp" path="res://button_theme1.tres" id="3_0dfcy"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_0dfcy"]
+font_size = 24
+font_color = Color(0.44136548, 0.4413655, 0.4413655, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_3k2th"]
+font_size = 72
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0dfcy"]
+bg_color = Color(0.14509805, 0.6117647, 0.6039216, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u648w"]
+bg_color = Color(0.060000002, 0.25, 0.24683334, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.12156863, 0.11764706, 0.2, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jdbbs"]
+bg_color = Color(0.1128, 0.47, 0.4640467, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Application" type="Control" unique_id=1088375521]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_qymcc")
+script = ExtResource("1_3k2th")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1972915006]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=597125616]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=1818397030]
+layout_mode = 2
+
+[node name="LabelResult" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=2084203154]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+label_settings = SubResource("LabelSettings_0dfcy")
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="LabelCurrentNumber" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1232658978]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "0"
+label_settings = SubResource("LabelSettings_3k2th")
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=144015042]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.2
+theme = ExtResource("3_0dfcy")
+
+[node name="Button_CE" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=223521825]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "CE"
+
+[node name="Button_C" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1681112420]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "C"
+
+[node name="Button_BackSpace" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1827446597]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "BackSpace"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1904062728]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="GridContainer" type="GridContainer" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=430757110]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 4.0
+columns = 3
+
+[node name="Button_7" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer" unique_id=328847360]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "7"
+
+[node name="Button_8" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer" unique_id=931108732]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "8"
+
+[node name="Button_9" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer" unique_id=869635707]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "9"
+
+[node name="Button_4" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer" unique_id=1935043813]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "4"
+
+[node name="Button_5" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer" unique_id=134904815]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "5"
+
+[node name="Button_6" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer" unique_id=528731977]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "6"
+
+[node name="Button_1" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer" unique_id=1822715391]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "1"
+
+[node name="Button_2" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer" unique_id=521655038]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "2"
+
+[node name="Button_3" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer" unique_id=485499089]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "3"
+
+[node name="Button_00" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer" unique_id=1123235014]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "00
+"
+
+[node name="Button_0" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer" unique_id=1972384570]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "0"
+
+[node name="Button_dot" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer" unique_id=765961049]
+layout_mode = 2
+text = "."
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1441588476]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("3_0dfcy")
+
+[node name="Button_div" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=295443550]
+layout_mode = 2
+size_flags_vertical = 3
+text = "÷"
+
+[node name="Button_mul" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1601125894]
+layout_mode = 2
+size_flags_vertical = 3
+text = "×"
+
+[node name="Button_add" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=660430748]
+layout_mode = 2
+size_flags_vertical = 3
+text = "+"
+
+[node name="Button_sub" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=297324858]
+layout_mode = 2
+size_flags_vertical = 3
+text = "-"
+
+[node name="Button_equal" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1316511339]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_0dfcy")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_u648w")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jdbbs")
+text = "="
+
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/Button_CE" to="." method="_on_button_ce_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/Button_C" to="." method="_on_button_c_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/Button_BackSpace" to="." method="_on_button_back_space_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer/Button_7" to="." method="_on_7_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer/Button_8" to="." method="_on_8_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer/Button_9" to="." method="_on_9_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer/Button_4" to="." method="_on_4_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer/Button_5" to="." method="_on_5_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer/Button_6" to="." method="_on_6_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer/Button_1" to="." method="_on_1_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer/Button_2" to="." method="_on_2_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer/Button_3" to="." method="_on_3_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer/Button_00" to="." method="_on_button_00_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer/Button_0" to="." method="_on_0_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/GridContainer/Button_dot" to="." method="_on_button_dot_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/Button_div" to="." method="_on_button_div_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/Button_mul" to="." method="_on_button_mul_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/Button_add" to="." method="_on_button_add_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/Button_sub" to="." method="_on_button_sub_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/Button_equal" to="." method="_on_button_equal_pressed"]
